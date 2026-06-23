@@ -1,0 +1,22 @@
+EVALUACIÓN TÉCNICA DEL ENTORNO
+==================================================
+Entorno: Visual Studio Code
+Sistema operativo: Windows
+
+Funcionalidad: 5/5
+Justificación: permite abrir carpetas, editar código, usar terminal integrada, ejecutar scripts, revisar errores y generar reportes.
+
+Compatibilidad: 5/5
+Justificación: funciona con Python, pandas y archivos CSV.
+
+Costo: 5/5
+Justificación: es gratuito y no requiere licencia paga.
+
+Rendimiento: 4/5
+Justificación: procesa los CSV del laboratorio sin bloquearse.
+
+Facilidad de uso: 5/5
+Justificación: facilita encontrar carpetas, scripts, reportes y errores.
+
+RECOMENDACIÓN FINAL
+Recomiendo VS Code porque es completo, gratuito y fácil de usar en contextos educativos.

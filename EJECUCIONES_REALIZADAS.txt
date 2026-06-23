@@ -1,0 +1,20 @@
+COMANDO: python src/05_script_con_errores.py
+RETORNO: 0
+SALIDA:
+Total de leche: 109341.85
+Promedio de leche: 10.956097194388779
+Script corregido y ejecutado correctamente.
+
+COMANDO: python src/06_reto_estudiante.py
+RETORNO: 0
+SALIDA:
+Reto completado correctamente.
+Archivo generado: reportes/reto_ventas_por_producto.csv
+Archivo generado: reportes/reto_maiz_por_finca.csv
+
+COMANDO: python src/03_generar_reporte.py
+RETORNO: 0
+SALIDA:
+Reporte generado correctamente:
+reportes/reporte_tecnico_semana13.txt
+También se generó: reportes/ventas_por_producto.csv
